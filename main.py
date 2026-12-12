@@ -11,8 +11,8 @@ import sys
 from pathlib import Path
 
 TIP = (
-    "Tip: pat your pockets before leaving: keys, wallet, phone, "
-    "dignity; the last slot never loads, so adulthood starts without it."
+    "Tip: keys, wallet, phone, dignity; pat your pockets before "
+    "leaving, because the last slot never loads and adulthood starts without it."
 )
 
 MAX_CHARS = 160
