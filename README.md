@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [Funniest Loading Screen Tip for Real Life Wins](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb): one loading screen tip, a single sentence of at most 25 words and 160 characters, about surviving everyday adult life.
 
-## The tip (126/160 characters, 20/25 words)
+## The tip (134/160 characters, 21/25 words)
 
-> Tip: pat your pockets before leaving: keys, wallet, phone, dignity; the last slot never loads, so adulthood starts without it.
+> Tip: keys, wallet, phone, dignity; pat your pockets before leaving, because the last slot never loads and adulthood starts without it.
 
 The angle: the pocket pat-down at the door escalates slot by slot — keys, wallet, phone — and the last slot, dignity, is the one that never finishes loading, so the day starts without it.
 
